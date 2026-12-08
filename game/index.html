@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pinball Nusantara — Meja Neon Pasar Malam</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0a0820;
+    overflow: hidden;
+  }
+  canvas {
+    display: block;
+    width: 1280px;
+    height: 800px;
+    margin: 0 auto;
+    image-rendering: auto;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<script type="module">
+  import { boot } from './src/main.js';
+  boot(document.getElementById('game'));
+</script>
+</body>
+</html>
